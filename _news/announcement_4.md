@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I give presentation about our work at NIPS 26'!
+I present our work at NIPS 26'! :sparkles: :smile:
